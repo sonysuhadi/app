@@ -1,16 +1,25 @@
+# DayFlow & PINCH — Official App Download Website
 
-# DayFlow — Website Unduhan Resmi
+Website resmi yang menjadi pusat informasi dan unduhan aplikasi **DayFlow** dan **PINCH** untuk pengguna Android dan iOS.
 
-Website resmi DayFlow yang dibuat sebagai halaman informasi dan pusat unduhan aplikasi DayFlow untuk pengguna Android dan iOS.
-
-Website ini menyediakan informasi aplikasi, tautan unduhan, serta panduan instalasi agar pengguna dapat memasang DayFlow pada perangkat masing-masing.
+Website ini menyediakan pengenalan aplikasi, informasi fitur, tautan unduhan, serta panduan instalasi agar pengguna dapat memperoleh aplikasi sesuai platform perangkat masing-masing.
 
 <p align="center">
   <img src="dayflow_logo.jpg" width="100" alt="DayFlow Logo">
 </p>
 
 <p align="center">
-  <strong>Your Workspace, Organized in One Place.</strong>
+  <strong>DayFlow</strong><br>
+  Your Workspace, Organized in One Place.
+</p>
+
+<p align="center">
+  <img src="pinch_logo.png" width="100" alt="PINCH Logo">
+</p>
+
+<p align="center">
+  <strong>PINCH</strong><br>
+  Stay Connected. Explore Together.
 </p>
 
 ---
@@ -21,20 +30,40 @@ Website ini menyediakan informasi aplikasi, tautan unduhan, serta panduan instal
 
 ## Tentang Proyek
 
-DayFlow merupakan aplikasi produktivitas dan kolaborasi yang dikembangkan untuk membantu pengguna mengelola aktivitas dan bekerja bersama dalam satu ruang kerja digital.
+Website ini dikembangkan sebagai halaman distribusi untuk dua aplikasi mobile:
 
-Website ini dibuat sebagai halaman distribusi aplikasi yang memudahkan pengguna mendapatkan file instalasi DayFlow untuk Android dan iOS.
+### 1. DayFlow
 
-Desain website mengutamakan tampilan yang sederhana, informatif, responsif, dan mudah digunakan.
+DayFlow merupakan aplikasi produktivitas dan kolaborasi yang membantu pengguna mengelola aktivitas dan bekerja bersama dalam satu ruang kerja digital.
+
+Fitur utama:
+- Task dan pengelolaan aktivitas.
+- Kalender kegiatan.
+- Personal dan shared workspace files.
+- Personal chat dan group chat.
+
+Repository aplikasi:  
+https://github.com/sonysuhadi/Dayflow
+
+### 2. PINCH
+
+PINCH merupakan aplikasi sosial berbasis lokasi yang membantu pengguna tetap terhubung dengan teman dan menjelajahi aktivitas bersama melalui peta.
+
+Fitur utama:
+- Peta lokasi teman.
+- Berbagi lokasi dengan teman.
+- Melihat perjalanan atau track teman.
+- Adventure GPS dan pencatatan perjalanan.
+- Fitur PINCH Pro.
 
 ## Fitur Website
 
 - Tampilan responsif untuk desktop, tablet, dan smartphone.
-- Informasi dan pengenalan aplikasi DayFlow.
-- Tombol unduhan khusus Android dan iOS.
+- Halaman informasi untuk DayFlow dan PINCH.
+- Identitas visual dan branding masing-masing aplikasi.
+- Tombol unduhan berdasarkan platform.
 - Integrasi Google Drive untuk distribusi file aplikasi.
-- Panduan instalasi untuk masing-masing platform.
-- Identitas visual dan branding DayFlow.
+- Panduan instalasi Android dan iOS.
 
 ## Teknologi yang Digunakan
 
@@ -44,30 +73,27 @@ Desain website mengutamakan tampilan yang sederhana, informatif, responsif, dan 
 | CSS3 | Tampilan dan desain responsif |
 | JavaScript | Fungsionalitas website |
 | Google Fonts | Tipografi |
-| Google Drive | Penyimpanan dan distribusi APK serta IPA |
+| Google Drive | Penyimpanan dan distribusi aplikasi |
 | GitHub Pages | Hosting website |
 | Git & GitHub | Version control dan pengelolaan kode |
 
-## Struktur Website
-
-Website terdiri dari beberapa bagian utama:
-
-1. **Navigation** — Menampilkan logo dan identitas DayFlow.
-2. **Hero Section** — Pengenalan aplikasi dan tombol unduhan.
-3. **Features** — Informasi fitur aplikasi DayFlow.
-4. **Installation Guide** — Panduan pemasangan aplikasi Android dan iOS.
-5. **Footer** — Informasi hak cipta dan identitas pengembang.
-
 ---
 
-## Unduh Aplikasi DayFlow
+## Unduh Aplikasi
 
-Pengguna dapat mengunduh aplikasi DayFlow melalui tautan berikut.
+### DayFlow
 
 | Platform | Format | Unduhan |
 |---|---|---|
 | Android | APK | [Download DayFlow APK](https://drive.google.com/file/d/12wCaxSXZwm9K4DF-rG7TBbB-kXhNQI2T/view) |
 | iOS | IPA | [Download DayFlow IPA](https://drive.google.com/file/d/1rBWTSfExjpCDqx4fk877n2M1oSOzC9_2/view) |
+
+### PINCH
+
+| Platform | Format | Unduhan |
+|---|---|---|
+| Android | APK | [Download PINCH APK](https://drive.google.com/file/d/1qVhGJ0-DvWAn6yGpz2ttMqathf6aYK2v/view) |
+| iOS | — | Belum tersedia |
 
 ---
 
@@ -75,40 +101,32 @@ Pengguna dapat mengunduh aplikasi DayFlow melalui tautan berikut.
 
 ### 1. Instalasi Android
 
-Untuk pengguna Android, aplikasi DayFlow dapat dipasang menggunakan file APK.
+Berlaku untuk DayFlow dan PINCH.
 
-Langkah-langkah instalasi:
-
-1. Buka website resmi DayFlow melalui browser di smartphone Android.
-2. Tekan tombol **Download APK**.
-3. Tunggu hingga file APK selesai diunduh.
-4. Buka file APK melalui notifikasi unduhan atau File Manager.
-5. Jika muncul peringatan keamanan, aktifkan izin instalasi aplikasi dari sumber tersebut untuk browser atau File Manager yang digunakan.
-6. Tekan tombol **Instal**.
-7. Tunggu hingga proses instalasi selesai.
-8. Buka aplikasi DayFlow melalui layar utama smartphone.
+1. Buka website resmi melalui browser smartphone Android.
+2. Pilih aplikasi yang ingin diunduh.
+3. Tekan tombol **Download APK**.
+4. Tunggu hingga file selesai diunduh.
+5. Buka file APK melalui notifikasi unduhan atau File Manager.
+6. Jika muncul peringatan keamanan, aktifkan izin instalasi aplikasi dari sumber tersebut.
+7. Tekan tombol **Instal**.
+8. Setelah selesai, buka aplikasi melalui layar utama smartphone.
 
 ### 2. Instalasi iOS (iPhone)
 
-Berbeda dengan Android yang menggunakan file APK, aplikasi iOS menggunakan format file IPA.
+Saat ini file IPA hanya tersedia untuk DayFlow.
 
-File IPA tidak dapat dipasang secara langsung melalui Safari seperti APK di Android.
-
-Untuk memasang DayFlow tanpa melalui App Store, pengguna dapat menggunakan metode **sideloading** dengan bantuan aplikasi **AltStore**.
+File IPA tidak dapat dipasang secara langsung melalui Safari seperti APK di Android. Untuk memasang aplikasi di luar App Store, pengguna dapat menggunakan metode **sideloading** dengan bantuan AltStore.
 
 #### Apa Itu Sideloading?
 
-Sideloading adalah metode memasang aplikasi iPhone dari luar App Store menggunakan file IPA.
-
-Dalam proses ini:
+Sideloading adalah metode memasang aplikasi iPhone dari luar App Store.
 
 - **Sideloading** merupakan metode pemasangan aplikasi.
 - **AltStore** merupakan aplikasi yang membantu melakukan signing dan instalasi file IPA.
 - **AltServer** merupakan program yang dijalankan di komputer untuk membantu memasang AltStore ke iPhone.
 
 #### Persyaratan
-
-Sebelum memulai, siapkan:
 
 - iPhone yang kompatibel dengan aplikasi DayFlow.
 - Komputer Windows atau macOS.
@@ -130,7 +148,7 @@ Sebelum memulai, siapkan:
 1. Buka situs resmi AltStore: https://altstore.io/.
 2. Unduh AltServer sesuai sistem operasi komputer.
 3. Instal dan jalankan AltServer.
-4. Ikuti petunjuk instalasi resmi untuk Windows atau macOS.
+4. Ikuti petunjuk instalasi resmi.
 
 **Langkah 3 — Pasang AltStore ke iPhone**
 
@@ -145,10 +163,9 @@ Sebelum memulai, siapkan:
 1. Buka aplikasi AltStore di iPhone.
 2. Masuk ke menu **My Apps**.
 3. Tekan tombol **+** di bagian atas.
-4. Cari dan pilih file `DayFlow.ipa` yang sudah diunduh.
+4. Cari dan pilih file `DayFlow.ipa`.
 5. Tunggu proses signing dan instalasi selesai.
 6. Setelah berhasil, DayFlow akan muncul di layar utama iPhone.
-7. Buka aplikasi DayFlow.
 
 #### Catatan Penting untuk Pengguna iOS
 
@@ -159,10 +176,8 @@ Sebelum memulai, siapkan:
 - Apple ID gratis umumnya memiliki batas maksimal 3 aplikasi sideload aktif secara bersamaan.
 - Instalasi bergantung pada kompatibilitas perangkat, versi iOS, dan konfigurasi aplikasi.
 - Sideloading bukan distribusi resmi melalui App Store.
-- Jika muncul peringatan keamanan terkait pengembang, ikuti petunjuk kepercayaan profil yang sesuai pada pengaturan iPhone.
 
-**Panduan resmi AltStore:**
-
+**Panduan resmi AltStore:**  
 https://altstore.io/faq/
 
 ---
@@ -170,36 +185,36 @@ https://altstore.io/faq/
 ## Struktur Repository
 
 ```text
-dayflow-download/
+app-download/
 ├── index.html
 ├── dayflow_logo.jpg
+├── pinch_logo.png
 └── README.md
 ```
 
 ## Website & Deployment
 
-Website DayFlow dibuat menggunakan HTML, CSS, dan JavaScript serta di-host menggunakan GitHub Pages dengan custom domain.
+Website dibuat menggunakan HTML, CSS, dan JavaScript serta di-host menggunakan GitHub Pages dengan custom domain.
 
-**Alamat Website:** https://app.sonysuhadi.web.id
+**Alamat Website:**  
+https://app.sonysuhadi.web.id
 
----
-
-## Proyek Terkait
+## Repository Aplikasi
 
 ### DayFlow Mobile Application
 
-Aplikasi mobile DayFlow dikembangkan secara terpisah menggunakan teknologi berikut:
-
+Teknologi:
 - Flutter & Dart
 - Firebase Authentication
 - Cloud Firestore
 - Supabase Storage
 
-**Repository Aplikasi:**
-
+Repository:  
 https://github.com/sonysuhadi/Dayflow
 
----
+### PINCH Mobile Application
+
+Aplikasi PINCH dikembangkan menggunakan Flutter dengan integrasi layanan backend dan peta untuk mendukung fitur sosial berbasis lokasi.
 
 ## Pengembang
 
@@ -213,10 +228,10 @@ Computer Engineering Student | Mobile & Web Development
 ---
 
 <p align="center">
-  <strong>DayFlow</strong><br>
-  Your Workspace, Organized in One Place.
+  <strong>DayFlow & PINCH</strong><br>
+  Built to organize, connect, and explore.
 </p>
 
 <p align="center">
-  © 2026 DayFlow. All rights reserved.
+  © 2026 DayFlow & PINCH. All rights reserved.
 </p>
